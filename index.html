@@ -10,6 +10,13 @@
   <link rel="preconnect" href="https://script.google.com">
   <link rel="preconnect" href="https://script.googleusercontent.com">
   <link rel="stylesheet" href="./css/style.css?v=11">
+  <style>
+    .coupon-terms { box-sizing:border-box; width:min(96%,440px); margin:12px auto; padding:12px 14px; border:1px solid rgba(255,255,255,.22); border-radius:14px; background:rgba(255,255,255,.09); color:#fff; text-align:left; font-size:12px; line-height:1.65; }
+    .coupon-terms h3 { margin:0 0 5px; font-size:13px; font-weight:900; color:#fff8a7; }
+    .coupon-terms ul { margin:0; padding-left:1.4em; }
+    .coupon-terms li + li { margin-top:4px; }
+    .staff-box .coupon-terms { width:100%; margin:10px 0 14px; background:rgba(0,0,0,.13); }
+  </style>
 </head>
 <body>
   <main class="app-shell" id="app">
@@ -107,6 +114,13 @@
         <span class="spin-main">タップでも回す</span>
       </button>
       <p class="fine-print">※ルーレットを回した時点で本日の抽選が確定します。特典は当日限り有効です。</p>
+      <section class="coupon-terms" aria-label="クレーンゲームクーポンの利用条件">
+        <h3>クレーンゲームクーポンの利用条件（無料・増量）</h3>
+        <ul>
+          <li>他のサービス・クーポンとの併用はできません。</li>
+          <li>1グループにつき、同一台でのご利用は1回までです。</li>
+        </ul>
+      </section>
     </section>
 
     <section id="resultView" class="view" hidden aria-live="polite">
@@ -136,6 +150,13 @@
           <strong>スタッフ確認用</strong>
           <p>ご利用時にこの画面をスタッフへお見せください。</p>
         </div>
+        <section class="coupon-terms" aria-label="クレーンゲームクーポンの利用条件">
+          <h3>クレーンゲームクーポンの利用条件（無料・増量）</h3>
+          <ul>
+            <li>他のサービス・クーポンとの併用はできません。</li>
+            <li>1グループにつき、同一台でのご利用は1回までです。</li>
+          </ul>
+        </section>
         <button class="redeem-button" id="redeemButton" type="button">スタッフ確認後に使用する</button>
       </div>
 
