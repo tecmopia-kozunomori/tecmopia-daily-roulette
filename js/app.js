@@ -263,6 +263,7 @@
     $('resultKicker').textContent = isLose ? '💧 ざんねん… 💧' : '🎉 おめでとう！ 🎉';
     $('resultTitle').textContent = isLose ? '今回の結果は…' : '本日の当たりは…';
     $('staffBox').hidden = isLose;
+    $('resultCouponTerms').hidden = isLose || (prize.id !== 'free1' && prize.id !== 'extra1');
     $('resultFinePrint').hidden = isLose;
     $('loseNote').hidden = !isLose;
     showView('resultView');
